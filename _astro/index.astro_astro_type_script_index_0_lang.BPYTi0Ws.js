@@ -101,7 +101,7 @@ var e={_source:`Вопросы и ключ: 03_методика/диагност
       <form data-mail novalidate>
         <label for="mail">${e.email.label}</label>
         <input id="mail" name="email" type="email" autocomplete="email" inputmode="email" required placeholder="name@example.ru">
-        <label class="check"><input type="checkbox" name="consent" required> <span>${v(e.email.consent)} <a href="${`/zona-komforta-test`.replace(/\/$/,``)}/politika" target="_blank">${e.email.consentLink}</a></span></label>
+        <label class="check"><input type="checkbox" name="consent" required> <span>${v(e.email.consent)} <a href="${`/`.replace(/\/$/,``)}/politika" target="_blank">${e.email.consentLink}</a></span></label>
         <label class="check"><input type="checkbox" name="research"> <span>${v(e.email.research)}</span></label>
         <button type="submit" class="btn btn-line">${e.email.button}</button>
         <p class="stub" data-mail-msg role="status"></p>
